@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Real-Time Tracking</title>
+
+    <link rel="stylesheet" href="/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- LEFT PANEL -->
+      <div class="panel">
+        <h2>📍 Destination</h2>
+
+        <form id="coordsForm">
+          <input id="lat" type="text" placeholder="Latitude" />
+          <input id="lng" type="text" placeholder="Longitude" />
+          <button id="btn" type="submit">Set Destination</button>
+        </form>
+
+        <div id="distanceBox" class="distance-card">
+          Waiting for location...
+        </div>
+      </div>
+
+      <!-- MAP CARD -->
+      <div class="map-wrapper">
+        <div id="map"></div>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+    <script src="https://cdn.socket.io/4.8.3/socket.io.min.js"></script>
+    <script src="/js/script.js"></script>
+  </body>
+</html>
